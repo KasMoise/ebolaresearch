@@ -1,0 +1,13 @@
+date,column,issue,value_before,rule_applied,value_after
+2026-05-15,new_cases_diff,negative_or_nan_diff,,clip to NaN then forward-filled by diff of cleaned cum,
+2026-05-17,new_cases_diff,negative_or_nan_diff,,clip to NaN then forward-filled by diff of cleaned cum,
+2026-10-15,new_cases_diff,negative_or_nan_diff,,clip to NaN then forward-filled by diff of cleaned cum,
+2026-10-16,new_cases_diff,negative_or_nan_diff,,clip to NaN then forward-filled by diff of cleaned cum,
+2026-05-15,new_deaths_diff,negative_or_nan_diff,,clip to NaN then forward-filled by diff of cleaned cum,
+2026-05-17,new_deaths_diff,negative_or_nan_diff,,clip to NaN then forward-filled by diff of cleaned cum,
+2026-10-15,new_deaths_diff,negative_or_nan_diff,,clip to NaN then forward-filled by diff of cleaned cum,
+2026-10-16,new_deaths_diff,negative_or_nan_diff,,clip to NaN then forward-filled by diff of cleaned cum,
+2026-12-14,new_cases,incomplete_week,,excluded from EVAL_ORIGINS (is_complete = False),
+2026-12-11,cum_deaths,national_vs_zonal_offset,+493 deaths (8.11%),national series authoritative; zonal used descriptive only; no correction applied; death features excluded,unchanged
+2026-12-14,nat_cases,file_integrity,insp_sitrep__national_cumulative_confirmed_cases.csv,sha256 recorded for provenance,c81b09aeb6d357891708281c9adba7b47bf95cbd21da9a4f93f6e4e872098f29
+2026-12-14,nat_deaths,file_integrity,insp_sitrep__national_cumulative_confirmed_deaths.csv,sha256 recorded for provenance,eb13aed057ad7db1d049fba89dfd49ad6e61d336c6ca26e073f939252af2d118

@@ -1,0 +1,10 @@
+model,horizon,quantile,n_origins,TP,FP,FN,TN,sensitivity,sens_desc_int_lo,sens_desc_int_hi,PPV,ppv_desc_int_lo,ppv_desc_int_hi
+hybrid_fallback,1,0.25,14,13,1,0,0,1.0,0.753,1.0,0.929,0.661,0.998
+hybrid_fallback,1,0.5,14,6,2,1,5,0.857,0.421,0.996,0.75,0.349,0.968
+hybrid_fallback,1,0.75,14,2,2,1,9,0.667,0.094,0.992,0.5,0.068,0.932
+hybrid_fallback,2,0.25,14,11,0,2,1,0.846,0.546,0.981,1.0,0.715,1.0
+hybrid_fallback,2,0.5,14,5,3,1,5,0.833,0.359,0.996,0.625,0.245,0.915
+hybrid_fallback,2,0.75,14,3,2,0,9,1.0,0.292,1.0,0.6,0.147,0.947
+hybrid_fallback,4,0.25,14,10,0,3,1,0.769,0.462,0.95,1.0,0.692,1.0
+hybrid_fallback,4,0.5,14,2,5,1,6,0.667,0.094,0.992,0.286,0.037,0.71
+hybrid_fallback,4,0.75,14,2,2,0,10,1.0,0.158,1.0,0.5,0.068,0.932

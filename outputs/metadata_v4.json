@@ -1,0 +1,104 @@
+{
+  "version": "v4",
+  "versions": {
+    "python": "3.12.13",
+    "numpy": "2.4.6",
+    "pandas": "3.0.3",
+    "xgboost": "3.3.0",
+    "shap": "0.52.0",
+    "seed": 42,
+    "timestamp": "2026-12-14T10:46:13.164523"
+  },
+  "target_definition": "Weekly notified confirmed BVD cases, aggregated by ISO week ending Monday, derived from the first difference of the national cumulative confirmed series (INSP sitrep). The national series is treated as authoritative; the zonal cum_deaths file shows a non-decaying offset consistent with a bounded reporting backlog reconciled at national level without zonal attribution. The exact offset value, reference date and growth window are recorded in RECONCILIATION_NOTE (built at the end of Cell 6) and in metadata_v4.json.",
+  "reconciliation_note": "National vs zonal cum_deaths: +493 non-decaying offset (8.11% of zonal total at 2026-12-11) accumulated 2026-05-20 \u2192 2026-10-30 (last date where BOTH national and zonal cum_deaths are non-NaN). Post-window daily gap: 0.10 deaths/day. Zonal ledger stops updating 8 day(s) before the national ledger. Interpreted as a bounded reporting backlog cleared at national level without zonal attribution. National series used as authoritative. Death features excluded from modeling pass to avoid contamination during the reconciliation window.",
+  "reconciliation_policy": "national_authoritative",
+  "reconciliation": {
+    "available": true,
+    "reference_date": "2026-12-11",
+    "offset_value_deaths": 493.0,
+    "relative_pct_of_zonal": 8.105886221637618,
+    "growth_window_start": "2026-05-20",
+    "growth_window_end": "2026-10-30",
+    "daily_gap_after": 0.0975609756097561,
+    "n_national_only_days": 8
+  },
+  "config": {
+    "seed": 42,
+    "horizons": [
+      1,
+      2,
+      4
+    ],
+    "features": [
+      "cases_lag_1",
+      "cases_lag_2",
+      "cases_lag_3",
+      "cases_lag_4",
+      "cases_mean_2",
+      "cases_mean_4",
+      "cases_growth_1",
+      "cases_growth_2"
+    ],
+    "features_include_deaths": false,
+    "W_GI_weekly": [
+      0.17987779476840918,
+      0.35551124619891683,
+      0.24978175531709423,
+      0.2148292037155798
+    ],
+    "MIN_TRAIN_WEEKS": 8,
+    "CORRECTION_CLIP": 1.5,
+    "common_support_models": [
+      "persistence",
+      "moving_avg_4",
+      "renewal",
+      "arima",
+      "xgboost",
+      "hybrid_fallback"
+    ]
+  },
+  "evaluation": {
+    "n_eval_origins_requested": 14,
+    "n_eval_origins_common_per_horizon": {
+      "1": 14,
+      "2": 14,
+      "4": 14
+    },
+    "n_weeks_df_feat_clean": 25,
+    "paired_comparisons": {
+      "n_computable": 15,
+      "n_significant": 0,
+      "policy": "p_t<0.05 AND 95% CI excludes 0"
+    }
+  },
+  "failures": {
+    "n_rows": 32,
+    "by_model": {
+      "hybrid": 32
+    }
+  },
+  "alerts": {
+    "available": true,
+    "n_rows": 9,
+    "interval_method": "exact_binomial_clopper_pearson (DESCRIPTIVE ONLY)",
+    "independence_assumption_violated": true,
+    "note": "Sensitivity and PPV intervals are exact binomial (Clopper\u2013Pearson). CRITICAL: these intervals assume independent observations. Successive weekly origins share overlapping history and are therefore dependent. The intervals are likely too narrow and are provided for descriptive purposes only. They must not be used for statistical inference or to claim confirmatory early-warning skill. The short evaluation window (n_origins \u2264 6) is insufficient for such claims."
+  },
+  "provenance": {
+    "repo": "INRB-UMIE/BDBV2026-Data",
+    "release": "build-2026-12-13-02f7c211"
+  },
+  "caveats": [
+    "Forecast target = notified cases, not onset-dated transmission.",
+    "Notification spikes may reflect data reconciliation (WHO/INSP).",
+    "Every reported metric (MAE, RMSE, WIS, paired test) is computed on the common support across all reference models and horizons.",
+    "All backtest failures are logged in backtest_failures_v4.csv; no exception is silently discarded.",
+    "Ablation is restricted to core variants present on every common-support origin; subset ablations reuse the same grid.",
+    "SHAP is disabled by default; when enabled, it explains a global calibration corrector distinct from the per-origin correctors used in the backtest.",
+    "QUALIFIER POLICY: the labels 'better'/'worse' are used ONLY when p_t < 0.05 AND the 95% CI of \u0394MAE excludes 0. Otherwise the wording is 'observed mean error (lower/higher), difference not statistically significant'. The label 'best model' is not used. On n_origins \u2264 6 no paired difference reaches significance, so all qualifiers are non-significant by construction. See 'evaluation.paired_comparisons' above.",
+    "EARLY-WARNING INTERVALS: sensitivity and PPV intervals use exact binomial (Clopper\u2013Pearson) CIs, not bootstrap. Bootstrap is degenerate (yields [1.0, 1.0]) when no classification error is observed among the n_origins cases. Even with exact CIs, the window (n_origins \u2264 6) is too short to support a confirmatory evaluation of alert skill; alerts remain exploratory.",
+    "RECONCILIATION CONSISTENCY: the national-vs-zonal cum_deaths offset is computed at the last date where BOTH series have a non-NaN value (recorded in 'reconciliation.reference_date' above). Reporting the offset at the last row of the outer merge would return NaN, since the zonal ledger stops updating before the national one. Metadata, diagnostic (Cell 6) and RECONCILIATION_NOTE all quote the same reference date.",
+    "Death-based features are EXCLUDED from the modeling pass.",
+    "The strict hybrid model ('hybrid') is NOT evaluable on this window (see Cell 20b: 2/1/0 valid origins for h=1/2/4, threshold = 5). It is excluded from comparative tables and from all figures. 'hybrid_fallback' is the reported proxy; its limitation (renewal when residuals are insufficient) is stated in figure titles and legends."
+  ]
+}

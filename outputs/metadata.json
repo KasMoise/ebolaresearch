@@ -1,0 +1,54 @@
+{
+  "versions": {
+    "python": "3.12.13",
+    "numpy": "2.4.6",
+    "pandas": "3.0.3",
+    "xgboost": "3.3.0",
+    "shap": "0.52.0",
+    "seed": 42,
+    "timestamp": "2026-10-15T21:26:40.825166"
+  },
+  "target_definition": "Weekly notified confirmed BVD cases, aggregated by ISO week ending Monday, derived from the first difference of the national cumulative confirmed series (INSP sitrep). The national series is treated as authoritative: the zonal cum_deaths file shows a non-decaying +493-death offset accumulated between 2026-08-11 and 2026-09-19, consistent with a bounded reporting backlog reconciled at national level without zonal attribution.",
+  "reconciliation_note": "National vs zonal cum_deaths: +493 non-decaying offset (11.98% of final zonal total) accumulated 2026-08-11 \u2192 2026-09-19. Interpreted as a bounded reporting backlog cleared at national level without zonal attribution. National series used as authoritative. Death features excluded from v3 modeling pass to avoid contamination during the reconciliation window.",
+  "reconciliation_policy": "national_authoritative",
+  "config": {
+    "seed": 42,
+    "horizons": [
+      1,
+      2,
+      4
+    ],
+    "features": [
+      "cases_lag_1",
+      "cases_lag_2",
+      "cases_lag_3",
+      "cases_lag_4",
+      "cases_mean_2",
+      "cases_mean_4",
+      "cases_growth_1",
+      "cases_growth_2"
+    ],
+    "features_include_deaths": false,
+    "W_GI_v2": [
+      0.17987779476840918,
+      0.35551124619891683,
+      0.24978175531709423,
+      0.2148292037155798
+    ],
+    "MIN_TRAIN_WEEKS": 8,
+    "CORRECTION_CLIP": 1.5
+  },
+  "provenance": {
+    "repo": "INRB-UMIE/BDBV2026-Data",
+    "release": "build-2026-10-15-c35fe45"
+  },
+  "caveats": [
+    "Forecast target = notified cases, not onset-dated transmission.",
+    "Notification spikes may reflect data reconciliation (WHO/INSP).",
+    "Evaluation horizons aligned to identical (origin, target) pairs.",
+    "Renewal GI discretization corrected (weekly boundaries).",
+    "ML corrections clipped to \u00b1CORRECTION_CLIP on log scale.",
+    "National vs zonal cum_deaths: +493 non-decaying offset (11.98% of final zonal total) accumulated 2026-08-11 \u2192 2026-09-19; national series used as authoritative source.",
+    "Death-based features (deaths_lag_*, deaths_mean_2) EXCLUDED from v3 modeling pass to avoid contamination during the reconciliation window. Reserved for future sensitivity analysis once the backlog is resolved."
+  ]
+}

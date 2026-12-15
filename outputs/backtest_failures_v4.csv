@@ -1,0 +1,33 @@
+model,horizon,origin,reason
+hybrid,1,7,non-finite prediction
+hybrid,1,7,insufficient residuals (0)
+hybrid,1,8,non-finite prediction
+hybrid,1,8,insufficient residuals (0)
+hybrid,1,9,non-finite prediction
+hybrid,1,9,insufficient residuals (1)
+hybrid,1,10,non-finite prediction
+hybrid,1,10,insufficient residuals (2)
+hybrid,2,7,non-finite prediction
+hybrid,2,7,insufficient residuals (0)
+hybrid,2,8,non-finite prediction
+hybrid,2,8,insufficient residuals (0)
+hybrid,2,9,non-finite prediction
+hybrid,2,9,insufficient residuals (0)
+hybrid,2,10,non-finite prediction
+hybrid,2,10,insufficient residuals (1)
+hybrid,2,11,non-finite prediction
+hybrid,2,11,insufficient residuals (2)
+hybrid,4,7,non-finite prediction
+hybrid,4,7,insufficient residuals (0)
+hybrid,4,8,non-finite prediction
+hybrid,4,8,insufficient residuals (0)
+hybrid,4,9,non-finite prediction
+hybrid,4,9,insufficient residuals (0)
+hybrid,4,10,non-finite prediction
+hybrid,4,10,insufficient residuals (0)
+hybrid,4,11,non-finite prediction
+hybrid,4,11,insufficient residuals (0)
+hybrid,4,12,non-finite prediction
+hybrid,4,12,insufficient residuals (1)
+hybrid,4,13,non-finite prediction
+hybrid,4,13,insufficient residuals (2)

@@ -1,0 +1,91 @@
+variant,origin,horizon,error
+hybrid_mean,7,1,not enough training origins (0)
+hybrid_linear,7,1,not enough training origins (0)
+hybrid_xgb,7,1,not enough training origins (0)
+hybrid_xgb_no_no_growth,7,1,not enough training origins
+hybrid_xgb_no_lags_only,7,1,not enough training origins
+hybrid_xgb_no_means_only,7,1,not enough training origins
+hybrid_mean,8,1,not enough training origins (0)
+hybrid_linear,8,1,not enough training origins (0)
+hybrid_xgb,8,1,not enough training origins (0)
+hybrid_xgb_no_no_growth,8,1,not enough training origins
+hybrid_xgb_no_lags_only,8,1,not enough training origins
+hybrid_xgb_no_means_only,8,1,not enough training origins
+hybrid_mean,9,1,not enough training origins (1)
+hybrid_linear,9,1,not enough training origins (1)
+hybrid_xgb,9,1,not enough training origins (1)
+hybrid_xgb_no_no_growth,9,1,not enough training origins
+hybrid_xgb_no_lags_only,9,1,not enough training origins
+hybrid_xgb_no_means_only,9,1,not enough training origins
+hybrid_mean,10,1,not enough training origins (2)
+hybrid_linear,10,1,not enough training origins (2)
+hybrid_xgb,10,1,not enough training origins (2)
+hybrid_xgb_no_no_growth,10,1,not enough training origins
+hybrid_xgb_no_lags_only,10,1,not enough training origins
+hybrid_xgb_no_means_only,10,1,not enough training origins
+hybrid_mean,7,2,not enough training origins (0)
+hybrid_linear,7,2,not enough training origins (0)
+hybrid_xgb,7,2,not enough training origins (0)
+hybrid_xgb_no_no_growth,7,2,not enough training origins
+hybrid_xgb_no_lags_only,7,2,not enough training origins
+hybrid_xgb_no_means_only,7,2,not enough training origins
+hybrid_mean,8,2,not enough training origins (0)
+hybrid_linear,8,2,not enough training origins (0)
+hybrid_xgb,8,2,not enough training origins (0)
+hybrid_xgb_no_no_growth,8,2,not enough training origins
+hybrid_xgb_no_lags_only,8,2,not enough training origins
+hybrid_xgb_no_means_only,8,2,not enough training origins
+hybrid_mean,9,2,not enough training origins (0)
+hybrid_linear,9,2,not enough training origins (0)
+hybrid_xgb,9,2,not enough training origins (0)
+hybrid_xgb_no_no_growth,9,2,not enough training origins
+hybrid_xgb_no_lags_only,9,2,not enough training origins
+hybrid_xgb_no_means_only,9,2,not enough training origins
+hybrid_mean,10,2,not enough training origins (1)
+hybrid_linear,10,2,not enough training origins (1)
+hybrid_xgb,10,2,not enough training origins (1)
+hybrid_xgb_no_no_growth,10,2,not enough training origins
+hybrid_xgb_no_lags_only,10,2,not enough training origins
+hybrid_xgb_no_means_only,10,2,not enough training origins
+hybrid_mean,11,2,not enough training origins (2)
+hybrid_linear,11,2,not enough training origins (2)
+hybrid_xgb,11,2,not enough training origins (2)
+hybrid_xgb_no_no_growth,11,2,not enough training origins
+hybrid_xgb_no_lags_only,11,2,not enough training origins
+hybrid_xgb_no_means_only,11,2,not enough training origins
+hybrid_mean,7,4,not enough training origins (0)
+hybrid_linear,7,4,not enough training origins (0)
+hybrid_xgb,7,4,not enough training origins (0)
+hybrid_xgb_no_no_growth,7,4,not enough training origins
+hybrid_xgb_no_lags_only,7,4,not enough training origins
+hybrid_xgb_no_means_only,7,4,not enough training origins
+hybrid_mean,8,4,not enough training origins (0)
+hybrid_linear,8,4,not enough training origins (0)
+hybrid_xgb,8,4,not enough training origins (0)
+hybrid_xgb_no_no_growth,8,4,not enough training origins
+hybrid_xgb_no_lags_only,8,4,not enough training origins
+hybrid_xgb_no_means_only,8,4,not enough training origins
+hybrid_mean,9,4,not enough training origins (0)
+hybrid_linear,9,4,not enough training origins (0)
+hybrid_xgb,9,4,not enough training origins (0)
+hybrid_xgb_no_no_growth,9,4,not enough training origins
+hybrid_xgb_no_lags_only,9,4,not enough training origins
+hybrid_xgb_no_means_only,9,4,not enough training origins
+hybrid_mean,10,4,not enough training origins (0)
+hybrid_linear,10,4,not enough training origins (0)
+hybrid_xgb,10,4,not enough training origins (0)
+hybrid_xgb_no_no_growth,10,4,not enough training origins
+hybrid_xgb_no_lags_only,10,4,not enough training origins
+hybrid_xgb_no_means_only,10,4,not enough training origins
+hybrid_mean,11,4,not enough training origins (0)
+hybrid_linear,11,4,not enough training origins (0)
+hybrid_xgb,11,4,not enough training origins (0)
+hybrid_xgb_no_no_growth,11,4,not enough training origins
+hybrid_xgb_no_lags_only,11,4,not enough training origins
+hybrid_xgb_no_means_only,11,4,not enough training origins
+hybrid_mean,12,4,not enough training origins (1)
+hybrid_linear,12,4,not enough training origins (1)
+hybrid_xgb,12,4,not enough training origins (1)
+hybrid_xgb_no_no_growth,12,4,not enough training origins
+hybrid_xgb_no_lags_only,12,4,not enough training origins
+hybrid_xgb_no_means_only,12,4,not enough training origins

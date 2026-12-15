@@ -1,0 +1,10 @@
+model,horizon,quantile,n_origins,TP,FP,FN,TN,sensitivity,sens_ci_lo,sens_ci_hi,PPV,ppv_ci_lo,ppv_ci_hi
+hybrid,1,0.25,0,0,0,0,0,—,—,—,—,—,—
+hybrid,1,0.5,0,0,0,0,0,—,—,—,—,—,—
+hybrid,1,0.75,0,0,0,0,0,—,—,—,—,—,—
+hybrid,2,0.25,0,0,0,0,0,—,—,—,—,—,—
+hybrid,2,0.5,0,0,0,0,0,—,—,—,—,—,—
+hybrid,2,0.75,0,0,0,0,0,—,—,—,—,—,—
+hybrid,4,0.25,0,0,0,0,0,—,—,—,—,—,—
+hybrid,4,0.5,0,0,0,0,0,—,—,—,—,—,—
+hybrid,4,0.75,0,0,0,0,0,—,—,—,—,—,—

@@ -1,0 +1,10 @@
+{
+  "env_{version_tag}.txt": "be4a308b3bd4faf98dde37491563255b43f790df9070b42a3ed00f437ab88b11",
+  "figures/fig1_forecast.png": "50126a6228eddc7f3df761397ed409267ae1fd0b3422aa4e8bb464815a819c2c",
+  "figures/fig2_models.png": "9523f0bf534692be33efa67a2e5f7a294c4b8ec4153d14de970847a6ddfe8080",
+  "figures/fig2b_ablation_status.png": "f4b3a9677c5570b7518331c083e464b134963dbbadf8a5336f6623574d50dcf9",
+  "figures/fig3_errors_by_origin.png": "f94f66b782ddbd66a4cc48124dcb035cb4b7d3c8b9e120f88ad8cabd24b95bbd",
+  "figures/fig4_gi_sensitivity.png": "b96f4a9b4d7cb51380fc11ce00354545aa92a1cb9e71179f5d8038ca0ab7ccfd",
+  "figures/fig6_shap_correction_v3.png": "f4c0c1fff5f3e05e780515ebf333e0ebed3bdef73af7053af6947bf78f2e7e7c",
+  "figures/fig_eda_national.png": "ff4826acfabd3c7a2b289ff3145f2117eac3810ef3f4f0f828a32b05f864ca71"
+}
